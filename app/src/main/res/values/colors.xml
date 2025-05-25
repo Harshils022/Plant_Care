@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="my_primary">#FFFFFF</color>
+    <color name="my_secondary">#7FF854</color>
+
+    <color name="overlay_black">#AA000000</color>
+
+    <color name="hint">#CCCCCC</color>
+    <color name="primary">#16E66D</color>
+    <color name="secondary">#00D6FF</color>
+</resources>

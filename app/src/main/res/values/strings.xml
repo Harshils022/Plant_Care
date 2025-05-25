@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Plant_Care</string>
+    <string name="plants">plants\n</string>
+    <string name="create_an_account">Create an account</string>
+    <string name="enter_your_email_to_sign_up_for_this_app">Enter your email to sign up for this app.</string>
+    <string name="email_domain_com">email@domain.com</string>
+    <string name="Continue">Continue</string>
+    <string name="or">OR</string>
+    <string name="google">google</string>
+    <string name="continue_with_google">Continue with google</string>
+    <string name="apple">apple</string>
+    <string name="continue_with_apple">Continue with apple</string>
+    <string name="by_clicking_you_agree_to_our_terms_of_service_and_privacy_policy">By clicking, you agree to our Terms of Service and Privacy Policy</string>
+    <string name="plantcare_logo">PlantCare Logo</string>
+    <string name="enter_email">Enter Email\n</string>
+    <string name="sign_up">Sign up</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="continue_with_phone_number">Continue with Phone Number</string>
+    <string name="already_have_an_account">Already have an account ?</string>
+    <string name="sign_in_here">Sign-In here</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="sign_in">Sign in</string>
+    <string name="sign_in_heading">Sign in</string>
+    <string name="enter_username">Enter Username</string>
+    <string name="sign_in_heading1">Sign in</string>
+    <string name="enter_phone_no">Enter phone no.</string>
+    <string name="login_in">Login in</string>
+    <string name="login_to_your_account">Login to your account</string>
+
+</resources>
